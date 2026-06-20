@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@font-face{
+    font-family: "LaleZar";
+    src: url("./assets/fonts/Lalezar.ttf") format("truetype");
+}
+@font-face{
+    font-family: "Yekan";
+    src: url("./assets/fonts/Yekan.ttf") format("truetype");
+}
+body{
+    font-family: "Yekan", sans-serif;
+}
